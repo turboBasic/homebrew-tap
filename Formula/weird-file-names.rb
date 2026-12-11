@@ -3,7 +3,7 @@ class WeirdFileNames < Formula
   homepage "https://github.com/turboBasic/weird-file-names"
   url "https://github.com/turboBasic/weird-file-names/archive/refs/tags/v1.1.0.tar.gz"
   version "1.1.0"
-  sha256 "9027c56e0612f2fd07b56c3decc176758d8fabab5468fb8673f6a807069fc426"
+  sha256 "1cb1eb2da34f6564f6298e3857a4da46c27c07e4cf77c44033cb6faaa1a2febb"
   license "MIT"
 
   def install
