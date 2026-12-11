@@ -1,9 +1,9 @@
 class WeirdFileNames < Formula
     desc "Create test fixtures with unusual file names"
     homepage "https://github.com/turboBasic/weird-file-names"
-    url "https://github.com/turboBasic/weird-file-names/archive/refs/tags/v1.2.0.tar.gz"
-    version "1.2.0"
-    sha256 "aa7ddf449d133e610a57b3af60191b210b3c2d657e28fa77edd6f8638f8cfd77"
+    url "https://github.com/turboBasic/weird-file-names/archive/refs/tags/v1.2.1.tar.gz"
+    version "1.2.1"
+    sha256 "01e373221b423357ba50638e50e9008ca5e179b123322d705c34355376a28a79"
     license "MIT"
 
     def install
